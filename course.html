@@ -2,6 +2,15 @@
 <header></header>
 <main><p><a href="courses.html">← All courses</a></p>
 <h1 id="course-title"></h1><p>Weekly tutoring schedule. Each slot shows the assigned tutor (— = no tutor).</p>
-<div class="scroll"><table id="schedule"></table></div></main>
+<div class="scroll"><table id="schedule"></table></div><h2>Advice from friends</h2>
+<div id="advice-list"></div>
+<h2>Have you taken this course before? Share advice</h2>
+<div id="done" class="note" hidden>Thanks for your advice! (Demo only — nothing was actually sent yet.)</div>
+<form data-demo>
+<label>Your name (optional)<input name="who" placeholder="Leave blank to stay anonymous"></label>
+<label>When did you take it?<input name="term" placeholder="e.g. Fall 2025"></label>
+<label>Your advice for future students<textarea name="advice" rows="4" required></textarea></label>
+<p><button class="btn" type="submit">Share advice</button></p>
+</form></main>
 <footer></footer>
 <script src="data.js"></script><script src="app.js"></script></body></html>

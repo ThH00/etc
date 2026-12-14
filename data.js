@@ -43,3 +43,11 @@ COURSES.forEach((c,ci)=>{
     });
   });
 });
+
+// Placeholder advice from past students. Add real entries per course id:
+// ADVICE["dynamics"].push({who:"Name or Anonymous",term:"Fall 2025",text:"..."})
+const ADVICE={};
+COURSES.forEach(c=>{ADVICE[c.id]=[
+  {who:"Anonymous",term:"Fall 2025",text:"Placeholder advice: start the problem sets early and go to tutoring before exams."},
+  {who:"Student Name",term:"Spring 2025",text:"Placeholder advice: practice past exams and make a one-page formula sheet."}
+];});

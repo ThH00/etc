@@ -23,6 +23,12 @@ if($("#schedule")){
   $("#schedule").innerHTML=t;
 }
 
+// Course advice
+if($("#advice-list")){
+  const id=(COURSES.find(x=>x.id===new URLSearchParams(location.search).get("c"))||COURSES[1]).id;
+  $("#advice-list").innerHTML=ADVICE[id].map(a=>`<div class="card" style="margin-bottom:10px">${a.text}<br><small>— ${a.who}, ${a.term}</small></div>`).join("");
+}
+
 // Team page
 if($("#team")) $("#team").innerHTML=Object.entries(TEAM).map(([g,ms])=>
   `<h2>${g}</h2><div class="grid">`+ms.map(m=>`<div class="card"><div class="avatar"></div>${m}</div>`).join("")+"</div>").join("");

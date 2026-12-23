@@ -1,21 +1,18 @@
 // ===== PLACEHOLDER DATA — edit this file to update the whole site =====
 const COURSES = [
-  {id:"statics",name:"Statics",code:"ENGR 201"},
-  {id:"dynamics",name:"Dynamics",code:"ENGR 202"},
-  {id:"thermo",name:"Thermodynamics",code:"ENGR 301"},
-  {id:"fluids",name:"Fluid Mechanics",code:"ENGR 302"},
-  {id:"mechmat",name:"Mechanics of Materials",code:"ENGR 210"},
-  {id:"circuits",name:"Circuits I",code:"ECE 201"},
-  {id:"digital",name:"Digital Logic",code:"ECE 210"},
-  {id:"programming",name:"Intro Programming",code:"CS 101"},
-  {id:"calc1",name:"Calculus I",code:"MATH 151"},
-  {id:"calc2",name:"Calculus II",code:"MATH 152"},
-  {id:"calc3",name:"Multivariable Calculus",code:"MATH 251"},
-  {id:"diffeq",name:"Differential Equations",code:"MATH 261"},
-  {id:"linalg",name:"Linear Algebra",code:"MATH 271"},
-  {id:"phys1",name:"Physics I (Mechanics)",code:"PHYS 201"},
-  {id:"phys2",name:"Physics II (E&M)",code:"PHYS 202"},
-  {id:"chem",name:"General Chemistry",code:"CHEM 101"}
+  {id:"statics",name:"Statics",code:"CIVE 210"},
+  {id:"dynamics",name:"Dynamics",code:"MECH 230"},
+  {id:"thermo",name:"Thermodynamics I",code:"MECH 310"},
+  {id:"fluids",name:"Introduction to Fluid Mechanics",code:"MECH 314"},
+  {id:"mechmat",name:"Mechanics of Materials",code:"MECH 320"},
+  {id:"materials",name:"Engineering Materials",code:"MECH 340"},
+  {id:"heat",name:"Heat Transfer",code:"MECH 412"},
+  {id:"controls",name:"Control Systems",code:"MECH 436"},
+  {id:"cad",name:"Computer Aided Drawing and Design",code:"MECH 201"},
+  {id:"circuits",name:"Electric Circuits",code:"EECE 210"},
+  {id:"programming",name:"Introduction to Programming using C",code:"EECE 231"},
+  {id:"electronics",name:"Electronics",code:"EECE 312"},
+  {id:"econ",name:"Engineering Economy",code:"INDE 301"}
 ];
 
 const TEAM = {

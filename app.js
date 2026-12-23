@@ -42,7 +42,7 @@ if($("#team")) $("#team").innerHTML=Object.entries(TEAM).map(([g,ms])=>
 // Apply form
 if($("#course-picks")){
   $("#course-picks").innerHTML=COURSES.map(c=>`<div class="row">
-    <label><input type="checkbox" name="course" value="${c.name}"> ${c.name}</label>
+    <label><input type="checkbox" name="course" value="${c.code} ${c.name}"> ${c.code} — ${c.name}</label>
     <select name="grade_${c.id}"><option value="">Grade</option>${["A","A-","B+","B","B-","C+","C"].map(g=>`<option>${g}</option>`).join("")}</select></div>`).join("");
   $("#avail").innerHTML=DAYS.map(d=>`<div class="days"><strong style="width:40px">${d}</strong>`+HOURS.map(h=>
     `<label><input type="checkbox" name="avail" value="${d} ${hourLabel(h)}">${hourLabel(h)}</label>`).join("")+"</div>").join("");

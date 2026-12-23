@@ -12,7 +12,12 @@ const COURSES = [
   {id:"circuits",name:"Electric Circuits",code:"EECE 210"},
   {id:"programming",name:"Introduction to Programming using C",code:"EECE 231"},
   {id:"electronics",name:"Electronics",code:"EECE 312"},
-  {id:"econ",name:"Engineering Economy",code:"INDE 301"}
+  {id:"econ",name:"Engineering Economy",code:"INDE 301"},
+  {id:"cpp",name:"Chemical Process Principles",code:"CHEN 201"},
+  {id:"chenthermo",name:"Thermodynamics I (Chemical)",code:"CHEN 214"},
+  {id:"chenfluids",name:"Introduction to Fluids Engineering",code:"CHEN 311"},
+  {id:"separation",name:"Separation Processes",code:"CHEN 312"},
+  {id:"reaction",name:"Reaction Engineering and Reactor Design",code:"CHEN 417"}
 ];
 
 const TEAM = {
@@ -52,6 +57,7 @@ COURSES.forEach(c=>{ADVICE[c.id]=[
 // Department colors, matched by course code prefix
 const DEPTS={
   MECH:{name:"Mechanical",color:"#1f6fb2"},
+  CHEN:{name:"Chemical",color:"#b02a4c"},
   CIVE:{name:"Civil & Environmental",color:"#2e7d4f"},
   EECE:{name:"Electrical & Computer",color:"#8a4fbf"},
   INDE:{name:"Industrial Engineering & Management",color:"#c2571a"}

@@ -63,3 +63,12 @@ const DEPTS={
   INDE:{name:"Industrial Engineering & Management",color:"#c2571a"}
 };
 const deptOf=c=>DEPTS[c.code.split(" ")[0]];
+
+// Usual term, based on AUB suggested study plans (not the registrar's term schedule)
+const TERMS={
+  statics:["Fall","Spring"],dynamics:["Spring"],thermo:["Fall"],fluids:["Spring"],mechmat:["Spring"],
+  materials:["Fall"],heat:["Spring"],controls:["Spring"],cad:["Spring"],circuits:["Fall","Spring"],
+  programming:["Fall"],electronics:["Fall"],econ:["Fall","Spring"],cpp:["Spring"],chenthermo:["Spring"],
+  chenfluids:["Fall"],separation:["Spring"],reaction:["Fall"]
+};
+const termTags=c=>(TERMS[c.id]||[]).map(t=>`<span class="term ${t.toLowerCase()}">${t}</span>`).join(" ");

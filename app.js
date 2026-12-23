@@ -8,9 +8,10 @@ const $=s=>document.querySelector(s);
 // Courses list
 if($("#course-list")){
   $("#course-list").innerHTML=COURSES.map(c=>
-    `<a class="card dept" style="--dept:${deptOf(c).color}" href="course.html?c=${c.id}"><strong>${c.name}</strong><br><small>${c.code} · ${deptOf(c).name}</small></a>`).join("");
+    `<a class="card dept" style="--dept:${deptOf(c).color}" href="course.html?c=${c.id}"><strong>${c.name}</strong><br><small>${c.code} · ${deptOf(c).name}</small><br>${termTags(c)}</a>`).join("");
   $("#course-list").insertAdjacentHTML("beforebegin",`<div class="legend">`+Object.values(DEPTS).map(d=>
     `<span style="--dept:${d.color}">${d.name}</span>`).join("")+"</div>");
+  $("#course-list").insertAdjacentHTML("beforebegin","<p><small>Fall / Spring labels show the usual term in AUB suggested study plans.</small></p>");
 }
 
 // Course schedule page
@@ -18,6 +19,7 @@ if($("#schedule")){
   const c=COURSES.find(x=>x.id===new URLSearchParams(location.search).get("c"))||COURSES[1];
   document.title=c.name+" — ETC";
   $("#course-title").textContent=c.name+" ("+c.code+")";
+  $("#course-title").insertAdjacentHTML("afterend",`<p>${termTags(c)} <small>Usual term in AUB study plans</small></p>`);
   $("#course-title").className="dept";
   $("#course-title").style.cssText=`--dept:${deptOf(c).color};padding-left:12px`;
   let t="<tr><th>Time</th>"+DAYS.map(d=>`<th>${d}</th>`).join("")+"</tr>";

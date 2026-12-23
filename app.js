@@ -6,14 +6,20 @@ document.querySelector("footer").innerHTML="Engineering Tutoring Center · Becht
 const $=s=>document.querySelector(s);
 
 // Courses list
-if($("#course-list")) $("#course-list").innerHTML=COURSES.map(c=>
-  `<a class="card" href="course.html?c=${c.id}"><strong>${c.name}</strong><br><small>${c.code}</small></a>`).join("");
+if($("#course-list")){
+  $("#course-list").innerHTML=COURSES.map(c=>
+    `<a class="card dept" style="--dept:${deptOf(c).color}" href="course.html?c=${c.id}"><strong>${c.name}</strong><br><small>${c.code} · ${deptOf(c).name}</small></a>`).join("");
+  $("#course-list").insertAdjacentHTML("beforebegin",`<div class="legend">`+Object.values(DEPTS).map(d=>
+    `<span style="--dept:${d.color}">${d.name}</span>`).join("")+"</div>");
+}
 
 // Course schedule page
 if($("#schedule")){
   const c=COURSES.find(x=>x.id===new URLSearchParams(location.search).get("c"))||COURSES[1];
   document.title=c.name+" — ETC";
   $("#course-title").textContent=c.name+" ("+c.code+")";
+  $("#course-title").className="dept";
+  $("#course-title").style.cssText=`--dept:${deptOf(c).color};padding-left:12px`;
   let t="<tr><th>Time</th>"+DAYS.map(d=>`<th>${d}</th>`).join("")+"</tr>";
   HOURS.forEach(h=>{
     t+=`<tr><th>${hourLabel(h)}</th>`+DAYS.map(d=>{

@@ -48,3 +48,12 @@ COURSES.forEach(c=>{ADVICE[c.id]=[
   {who:"Anonymous",term:"Fall 2025",text:"Placeholder advice: start the problem sets early and go to tutoring before exams."},
   {who:"Student Name",term:"Spring 2025",text:"Placeholder advice: practice past exams and make a one-page formula sheet."}
 ];});
+
+// Department colors, matched by course code prefix
+const DEPTS={
+  MECH:{name:"Mechanical",color:"#1f6fb2"},
+  CIVE:{name:"Civil & Environmental",color:"#2e7d4f"},
+  EECE:{name:"Electrical & Computer",color:"#8a4fbf"},
+  INDE:{name:"Industrial Engineering & Management",color:"#c2571a"}
+};
+const deptOf=c=>DEPTS[c.code.split(" ")[0]];
